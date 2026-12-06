@@ -27,4 +27,9 @@ backend/storage/*
 backend!/storage/.keep
 backend.byebug_history
 # Ignore master key for decrypting credentials and more.
-backend/config/master.key
+backend/config/master.key.env
+.env.*
+!.env.example
+node_modules/
+*.pem
+*.key
